@@ -1,0 +1,23 @@
+{
+  "name": "Arthur Skills Pack",
+  "version": "0.1.0",
+  "default_stack": "node-typescript",
+  "deployment_target": "railway",
+  "skills": [
+    "app-idea-to-spec",
+    "repo-structure-designer",
+    "feature-scope-slicer",
+    "node-api-generator",
+    "crud-feature-builder",
+    "env-config-manager",
+    "lint-and-validate",
+    "bugfix-flow",
+    "repo-bootstrap",
+    "pr-creator",
+    "issue-to-feature",
+    "deploy-railway",
+    "preview-deploy",
+    "production-release",
+    "ship-feature"
+  ]
+}

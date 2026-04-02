@@ -1,0 +1,11 @@
+{
+  "name": "arthur-skills-repo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A focused installable skill library for GitHub CLI, Node/TypeScript, and Railway workflows.",
+  "license": "MIT",
+  "scripts": {
+    "install:skills": "bash scripts/install-skills.sh",
+    "list:skills": "find skills -mindepth 1 -maxdepth 1 -type d | sort"
+  }
+}
